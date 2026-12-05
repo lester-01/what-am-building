@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T03:58:06Z",
+  "generated_at": "2026-12-05T11:35:30Z",
   "extras_min_rank": 9000,
   "projects": [
     {
@@ -237,7 +237,7 @@
       "rank": 2300,
       "website": null,
       "fork": false,
-      "pushed_at": "2026-12-04T03:40:01Z",
+      "pushed_at": "2026-12-05T08:21:41Z",
       "extra": false,
       "display_name": "NATBridge: reverse proxy over QUIC"
     },
