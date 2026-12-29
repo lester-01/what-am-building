@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T10:56:38Z",
+  "generated_at": "2026-12-29T10:31:41Z",
   "extras_min_rank": 9000,
   "projects": [
     {
@@ -237,7 +237,7 @@
       "rank": 2300,
       "website": null,
       "fork": false,
-      "pushed_at": "2026-12-27T15:24:33Z",
+      "pushed_at": "2026-12-29T09:17:56Z",
       "extra": false,
       "display_name": "NATBridge: reverse proxy over QUIC"
     },
@@ -443,7 +443,7 @@
       "rank": 3100,
       "website": null,
       "fork": false,
-      "pushed_at": "2026-12-27T12:28:06Z",
+      "pushed_at": "2026-12-28T15:17:31Z",
       "extra": false,
       "display_name": "Cursor Agent on Android (Termux)"
     },
