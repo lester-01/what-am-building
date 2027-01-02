@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T10:46:00Z",
+  "generated_at": "2027-01-02T09:58:02Z",
   "extras_min_rank": 9000,
   "projects": [
     {
@@ -443,7 +443,7 @@
       "rank": 3100,
       "website": null,
       "fork": false,
-      "pushed_at": "2026-12-31T13:47:14Z",
+      "pushed_at": "2027-01-01T14:21:36Z",
       "extra": false,
       "display_name": "Cursor Agent on Android (Termux)"
     },
